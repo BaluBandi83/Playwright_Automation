@@ -1,0 +1,31 @@
+{
+  "homePage": {
+    "simpleFormDemoLink": "text=Simple Form Demo",
+    "dragDropSlidersLink": "a[href=\"https://www.lambdatest.com/selenium-playground/drag-drop-range-sliders-demo\"]",
+    "inputFormSubmitLink": "text=Input Form Submit"
+  },
+  "simpleFormPage": {
+    "messageInput": "input#user-message",
+    "getCheckedValueButton": "#showInput",
+    "messageDisplay": "#message"
+  },
+  "dragDropSlidersPage": {
+    "slider": "input[type=\"range\"][value=\"15\"]",
+    "rangeValue": "#rangeSuccess"
+  },
+  "inputFormPage": {
+    "nameField": "#name",
+    "emailField": "#inputEmail4",
+    "passwordField": "#inputPassword4",
+    "companyField": "#company",
+    "websiteField": "#websitename",
+    "countryDropdown": "select[name=\"country\"].w-full.border.border-gray-90",
+    "cityField": "#inputCity",
+    "address1Field": "#inputAddress1",
+    "address2Field": "#inputAddress2",
+    "stateField": "#inputState",
+    "zipField": "#inputZip",
+    "submitButton": "button.selenium_btn[type=\"submit\"]",
+    "successMessage": ".success-msg"
+  }
+}

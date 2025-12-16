@@ -1,0 +1,28 @@
+{
+  "name": "playwright-lambdatest-certification",
+  "version": "1.0.0",
+  "description": "Playwright tests for LambdaTest certification",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:parallel": "npx playwright test --workers=2",
+    "test:local": "npx playwright test --config=playwright.local.config.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.3.1",
+    "typescript": "^5.0.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1",
+    "playwright-core": "^1.56.1",
+    "undici-types": "^6.21.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

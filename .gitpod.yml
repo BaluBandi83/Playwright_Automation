@@ -1,0 +1,36 @@
+tasks:
+  - init: |
+      npm install
+      npx playwright install
+    command: |
+      echo "🚀 Playwright LambdaTest Certification Environment Ready!"
+      echo ""
+      echo "📋 Next Steps:"
+      echo "1. Set your LambdaTest credentials:"
+      echo "   export LT_USERNAME=your_username"
+      echo "   export LT_ACCESS_KEY=your_access_key"
+      echo ""
+      echo "2. Run tests on LambdaTest Cloud:"
+      echo "   npm test"
+      echo ""
+      echo "3. Run tests locally (optional):"
+      echo "   npm run test:local"
+      echo ""
+      echo "📊 View results at: https://automation.lambdatest.com/"
+
+ports:
+  - port: 9323
+    onOpen: ignore
+  - port: 3000-8999
+    onOpen: ignore
+
+vscode:
+  extensions:
+    - ms-playwright.playwright
+    - ms-vscode.vscode-typescript-next
+
+github:
+  prebuilds:
+    main: true
+    branches: true
+    pullRequests: true
